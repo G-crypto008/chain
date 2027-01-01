@@ -1,6 +1,6 @@
 ![Banner](img/banner.png)
 
-# Quantus Network Node Installation Guide
+# Quantus Network Node Installation Guides
 
 This guide will help you install and run a Quantus Network node for mining.
 
